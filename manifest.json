@@ -1,0 +1,16 @@
+{
+  "name": "店面頂讓評估",
+  "short_name": "店面頂讓評估",
+  "description": "別人開價的頂讓金值不值得？拆成設備殘值、剩餘租約、原店真實營收三塊估合理價，對照開價給議價目標與回本期",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2EADB",
+  "theme_color": "#3B2A1E",
+  "lang": "zh-TW",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
