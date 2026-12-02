@@ -4,7 +4,7 @@
 
 - 純靜態：`index.html`（CSS）＋`data.js`（計算引擎 `window.STE`，node 可 require）＋`app.js`（畫面）＋`watermark.js`（`TOOL_WATERMARK` 馬克老師浮水印，列印用）＋`manual.html`＋PWA。
 - 本機預覽 port **8928**（`.claude/launch.json` 的 `shop-takeover-evaluator`）。visitor-badge `m255525.shoptakeoverevaluator`（手冊 `.manual`）。
-- 尚未上線。上線後在這裡記網址與日期；改版要升 `service-worker.js` 的 `CACHE_NAME` 再 push。
+- **2026-12-02 已上線** <https://m255525.github.io/shop-takeover-evaluator/>（`publish.mjs`：建 repo＋push → 開 Pages → 補 master 部署規則 → workflow_dispatch）。程式牆 `REPO_META`、github-dashboard、AI 工具導航已登記。改版後升 `service-worker.js` 的 `CACHE_NAME` 再 push。
 
 ## 規則（`data.js`，金額單位萬元）
 - 頂讓金＝① 設備裝潢 ＋ ② 租約 ＋ ③ 客源，各算低／中／高；合計負數以 0 計。開價 ≤ 低＝good（划算）、≤ 高＝mid（可議）、> 高＝bad（偏高）；議價目標＝中值（不高於開價，取 0.5 萬）。
